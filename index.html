@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A True Friend (Shireen) ✨</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="particles"></div>
+    <div class="balloons"></div>
+    <div class="sparkles"></div>
+    
+    <!-- Password Screen -->
+    <div id="passwordOverlay">
+        <div class="password-box">
+            <div class="password-animation">
+               <div class="sparkle-star">✧</div>
+               <div class="sparkle-star">✧</div>
+               <div class="sparkle-star">✧</div>
+            </div>
+            <h3>Enter Our Secret Code</h3>
+            <input type="text" id="passwordInput" placeholder="Hint: The nickname i calls you ">
+            <button id="passwordBtn">Unlock Memories <i class="fas fa-lock-open"></i></button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container" id="mainContent">
+        <!-- Music Player -->
+        <div class="music-player">
+            <button id="musicBtn"><i class="fas fa-music"></i></button>
+            <div class="music-visualizer">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+        
+        <!-- Header -->
+        <header class="fade-in">
+            <div class="title-wrapper">
+                <h1>For <span id="typewriter"></span><span class="cursor">|</span></h1>
+                <div class="title-decoration">
+                    <span class="emoji-float">✨</span>
+                    <span class="emoji-float">🌸</span>
+                    <span class="emoji-float">😁</span>
+                </div>
+            </div>
+            <p class="subtitle">A celebration of our friendship</p>
+            <div class="scroll-hint">
+                <span>Scroll Down</span>
+                <div class="mouse"></div>
+            </div>
+        </header>
+
+        <!-- Photo Gallery -->
+        <section class="gallery-section fade-in">
+            <div class="section-header">
+                <h2><i class="fas fa-camera-retro"></i> Some nice Moments</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="gallery-carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-reaction="🐱">
+                        <img src="images/image1.png" alt="Memory 1">
+                        <div class="photo-frame"></div>
+                    </div>
+                    <div class="carousel-item" data-reaction="😂">
+                        <img src="images/image2.png" alt="Memory 2">
+                        <div class="photo-frame"></div>
+                    </div>
+                    <!-- Add more images as needed -->
+                </div>
+                <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="reaction-zone"></div>
+        </section>
+
+        <!-- Poetry Section -->
+        <section class="poetry-section fade-in">
+            <div class="section-header">
+                <h2><i class="fas fa-pen-fancy"></i> Some lines that are so cool </h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="poetry-box">
+                <div class="poem" id="typewriter-poem"></div>
+                <div class="ink-splash"></div>
+            </div>
+        </section>
+
+        <!-- Birthday Countdown -->
+        <section class="countdown-section fade-in">
+            <div class="section-header">
+                <h2><i class="fas fa-birthday-cake"></i> Birthday Countdown</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+                <div class="countdown-box">
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+                <div class="countdown-box">
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+                <div class="countdown-box">
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+            </div>
+            <div class="birthday-message" id="birthdayMessage"></div>
+        </section>
+
+        <!-- Interactive Surprise -->
+        <section class="surprise-section fade-in">
+            <div class="surprise-card">
+                <div class="card-front">
+                    <div class="gift-box">
+                        <div class="lid"></div>
+                        <div class="box"></div>
+                        <div class="bow"></div>
+                    </div>
+                    <p>Click to Open Your Gift!</p>
+                </div>
+                <div class="card-back">
+                    <div class="surprise-content">
+                        <h3>For You, My Friend</h3>
+                        <p>You make every day brighter!</p>
+                        <button id="confettiBtn">Celebrate Us! <i class="fas fa-sparkles"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="fade-in">
+        <div class="password-animation">
+           <div class="floating-balloon">🎈</div>
+           <div class="floating-balloon">🎈</div>
+        </div>
+            <p>Made with true friendship  by <span>VVVVVV</span></p>
+            <p id="currentDate"></p>
+        </footer>
+    </div>
+
+    <!-- Hidden Audio -->
+    <audio id="bgMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
